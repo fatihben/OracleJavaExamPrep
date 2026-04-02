@@ -1,0 +1,19 @@
+public class Varargs {
+    void m1(int a, int...b){
+        System.out.println(b.length);
+    }
+    void m1(char c, String...d){
+        System.out.println(d.length);
+    }
+   // void m1(String...e, int f){//VARARG SON ELEMENT OLMALI
+    //    System.out.println(e.length);
+   // }
+
+    public static void main(String[] args) {
+        Varargs vrg=new Varargs();
+        vrg.m1(3,4,5,6,7);
+        //vrg.m1(67,"Hello", "Hi");//ilk element char olmalıydı
+        vrg.m1('c',75,80,90);//char olan c yi integer olarak kabul etti!!!!
+        vrg.m1('d',"Hello");
+    }
+}
